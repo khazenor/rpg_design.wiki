@@ -1,6 +1,6 @@
 # Physical
 ## Brute Force
-- lv1: 2 PP, 1 Leg/Arm, dc12 check. Can injure a body part but not incapacitate it. On success, conduct the check again to gain an emotional advantage
+- lv1: 2 PP, 1 Leg/Arm, dc12 check. Damage a body part or object. On success, conduct the check again to gain an emotional advantage
 # Mental
 ## Observe Entity
 - lv1: 2 MP, dc12 check. Observe an entity to gain an mental advantage.
