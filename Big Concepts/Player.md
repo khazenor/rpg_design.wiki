@@ -14,8 +14,13 @@ every time is the entities turn, AP's go up by one unless they are at their max 
 - use for social interactions
 ## Body parts
 - 2 arms, 2 legs, head, chest
+- body parts can be healthy, injured or incapacitated
 - head and chest are crucial to survival, if they are incapacitated the entity will die
-- arms and legs are usually required for actions, if they are hurt it will make the action x2 as hard, if they are incapacitated they cannot be used for the action
+- arms and legs are usually required for actions
+### Injury
+- if arms and legs are injured it will make the actions that requires then cost x2 more points, if they are incapacitated they cannot be used for the action
+- if the chest is injured, all physical actions costs x2 points
+- if head is injured, all emotional and mental actions cost x2 points
 # Training
 - physical points and mental points can up upgraded by training. When visiting locations that provide training you can spend a [time slot](https://github.com/khazenor/rpg_design/wiki/Time#time-slots) to engage in either physical or mental training
 - training consumes 3 points and gives a either a physical or mental expertise point
