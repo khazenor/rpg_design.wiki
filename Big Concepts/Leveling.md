@@ -1,5 +1,9 @@
+# Training
+Each subjects can be trained in a settlement. Training takes a [time slot](https://github.com/khazenor/rpg_design/wiki/Time#time-slots) and get a point of expertise in a subject
+## Level up requirements
+To obtain level N you must be at level N-1 and have N expertise points in a given subject. Upon leveling up, you will lose N expertise.
 
-# base attribute leveling
+# base subject stats
 ### 0: default
 - AP Cap: 2
 - AP regeneration/turn: 2

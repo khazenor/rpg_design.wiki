@@ -22,8 +22,3 @@ For every base attribute, points is assign to the player to keep track of what a
 #### Injury stats
 - arms/legs dc10 save from being injured, dc8 save from being incapacitated
 - head/chest dc7 save from being injured, dc5 save from being incapacitated
-# Training
-- action points can up upgraded by training. When visiting locations that provide training you can spend a [time slot](https://github.com/khazenor/rpg_design/wiki/Time#time-slots) to engage in either physical or mental training
-- training consumes 3 points and gives a either a physical or mental expertise point
-- when leveling up, the player lose the expertise points equal to the level's expertise requirement
-- Check [the section on leveling](https://github.com/khazenor/rpg_design/wiki/Leveling) for requirements
