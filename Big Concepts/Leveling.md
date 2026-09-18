@@ -1,5 +1,5 @@
 
-## Levels
+# base attribute leveling
 ### 0: default
 - AP Cap: 5
 - AP regeneration/turn: 1

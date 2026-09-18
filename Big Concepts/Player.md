@@ -5,13 +5,10 @@ Can be earned for various subjects to keep track of expertise on the subject
 - Physical
 - Mental
 ## Action points (AP)
-every time is the entities turn, AP's go up by one unless they are at their max value
-### Physical points (SP)
-- used for physical actions
-### Mental points (MP)
-- use for mental actions
-### Emotional points (EP)
-- use for social interactions
+For every base attribute, points is assign to the player to keep track of what actions they can do. Physical points (SP) is used for physical actions, mental points (MP) for mental actions while emotional points (EP) for social interactions.
+### Rules
+- every time is the entities turn, AP's go up by one unless they are at their max value
+
 ## Body parts
 - 2 arms, 2 legs, head, chest
 - body parts can be healthy, injured or incapacitated
