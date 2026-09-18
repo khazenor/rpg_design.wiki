@@ -1,0 +1,1 @@
+Colleges represents a poll of knowledge based on a certain subject.  When exploring, players might encounter artifacts containing information on various actions. Players may only learn those skills if they have proper training on the subject.
