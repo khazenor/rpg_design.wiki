@@ -5,6 +5,7 @@ Every encounter is crafted such that enough advantage on either parties will res
 - **Regeneration**: Choose one of your AP and regenerate it
 - **Engage**: If you are not engaged with another entity, you may engage. If you are already engaged with another entity, you may disengage.  When you disengage, you provoke an action of opportunity (when the other engage entity may use any of their actions on you)
 - **Action**: You may use any number of actions you feel like provided you have points. For each action, the entity you engage may choose to react with any of their actions as well.
+  - If the actions are both offensive, compare power levels of the actions and higher power gets to deliver the blow to the body part
 # Physical encounters
 - mostly focusing on using actions and preventing opponents from using actions
 # Mental and emotional advantages
